@@ -16,8 +16,8 @@ I am an aspiring Data Analyst passionate about transforming raw data into meanin
 - Interested in solving real-world business problems using data.
 - Experienced in creating interactive Power BI dashboards.
 - Skilled in SQL querying, data cleaning, and data analysis.
-- Continuously improving my Python and analytical skills.
-- Looking for opportunities in Data Analyst and MIS Executive roles.
+- Continuously improving my SQL and analytical skills.
+- Looking for opportunities in Data Analyst and SQL Developer roles.
 
 ---
 
